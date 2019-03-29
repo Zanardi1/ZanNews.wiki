@@ -6,6 +6,6 @@
 
 [News Sources](https://github.com/Zanardi1/ZanScore/wiki/News-Sources)
 
-Options
+[Options](https://github.com/Zanardi1/ZanScore/wiki/Options)
 
 About
