@@ -1,6 +1,6 @@
 [Home](https://github.com/Zanardi1/ZanScore/wiki)
 
-Menu
+[Menu](https://github.com/Zanardi1/ZanScore/wiki/Menu)
 
 Download
 
