@@ -2,7 +2,7 @@
 
 [Menu](https://github.com/Zanardi1/ZanScore/wiki/Menu)
 
-Download
+[Download](https://github.com/Zanardi1/ZanScore/wiki/Download)
 
 News Sources
 
