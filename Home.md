@@ -9,3 +9,5 @@ The main features of _ZanScore_ are:
 4. Add, edit, reorder and delete news sources (from those entered by the user);
 5. 6 options from 3 categories, for a higher customization of the program.
 
+Before getting started, you must know how ZanScore handles its news sources. You can do that [here](https://github.com/Zanardi1/ZanScore/wiki/News-Sources-Types).
+
