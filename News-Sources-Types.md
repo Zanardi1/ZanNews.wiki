@@ -1,0 +1,4 @@
+There are two types of news sources in ZanScore:
+
+1. **Library**. It's a collection of about 100 predefined news sources, from 10 categories. This library is meant to offer the user a starting point for using the program and for reading news. The library cannot be edited;
+1. **User-entered sources**. It's a collection of news sources entered by the user. To be able to read news from your favorite news source, you must know the URL for the RSS file (most often, this problem is solved by searching it on a search engine). Entering a new source is fast and easy: you need to give it a name (usually the name of the news source, but it's not mandatory) and the specified URL. The news sources belonging to this category can be added, edited, enabled, disabled and reordered (which means changing the order from the user-entered sources list).
