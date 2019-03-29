@@ -8,4 +8,4 @@
 
 [Options](https://github.com/Zanardi1/ZanScore/wiki/Options)
 
-About
+[About](https://github.com/Zanardi1/ZanScore/wiki/About)
