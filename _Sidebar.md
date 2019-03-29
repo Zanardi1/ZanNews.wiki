@@ -4,7 +4,7 @@
 
 [Download](https://github.com/Zanardi1/ZanScore/wiki/Download)
 
-News Sources
+[News Sources](https://github.com/Zanardi1/ZanScore/wiki/News-Sources)
 
 Options
 
