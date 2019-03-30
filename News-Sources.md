@@ -21,3 +21,14 @@ The **Edit** options will show a window (pictured below) that allows the user to
 ![Edit News Sources](https://github.com/Zanardi1/ZanScore/blob/master/ZanScore/Wiki%20pics/Edit%20News%20Sources.PNG)
 
 The **Edit** also has three buttons, each one for the three function that can be found here. Before one function can be accessed, the user must click the button corresponding to it.
+
+The **News Library** option will open the News Library window, which contains a default library of many news sources. This library cannot be edited. A picture of the News Library window is presented below.
+
+![News Library window](https://github.com/Zanardi1/ZanScore/blob/master/ZanScore/Wiki%20pics/News%20Library.PNG)
+
+The News Library window has two parts:
+1. **The category part** (left), which contains a list box with 10 news categories;
+1. **The news sources part** (right), which contains the news sources that belong to a certain category.
+
+The category part contains a list box with 10 categories, after which the library news sources are divided. Clicking one category updates the news sources part, showing the sources that belong to the selected category. When the news library window is opened, the first category is selected by default.
+The news sources part displays the news sources that belong to a selected category. To read the news from a certain news source, double click on it. The library window will disappear and the news from the selected news source will be loaded, if the RSS file can be processed.
