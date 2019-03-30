@@ -11,3 +11,13 @@ The main features of _ZanNews_ are:
 
 Before getting started, you must know how ZanNews handles its news sources. You can do that [here](https://github.com/Zanardi1/ZanScore/wiki/News-Sources-Types).
 
+The main window program is shown in the following picture:
+![Main Window](https://github.com/Zanardi1/ZanScore/blob/master/ZanScore/Wiki%20pics/Main%20Window.PNG)
+
+The main window has three distinct parts:
+1. **The main menu**. It is discussed [here](https://github.com/Zanardi1/ZanScore/wiki/Menu);
+1. **The grid with the downloaded news**. In this grid will be shown all the downloaded news, no matter their type. To access a news, click on it and it will be shown in the browser on the right. The grid has three columns: 
+     1. The news source;
+     1. The news title;
+     1. The news description.
+1. **The browser**. The browser will display the selected news, for the user to read.
