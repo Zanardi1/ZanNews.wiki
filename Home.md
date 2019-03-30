@@ -21,3 +21,5 @@ The main window has three distinct parts:
      1. The news title;
      1. The news description.
 1. **The browser**. The browser will display the selected news, for the user to read.
+
+The lower part of the main window has a status bar with some helping text and a download bar, to see the progress of the download.
