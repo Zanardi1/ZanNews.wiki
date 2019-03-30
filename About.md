@@ -1,1 +1,1 @@
-Lorem Ipsum.
+This is the window containing different information about **ZanScore**.
